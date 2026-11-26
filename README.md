@@ -52,8 +52,8 @@ Both are public, indexable and linked from the site footer, the app pages and th
 
 - An emerald and gold cinematic theme using the app's own Manrope and Playfair
   Display fonts
-- Reverse countdowns, money goals, the money hub, life events, habits and
-  password-locked private goals
+- Reverse countdowns, money goals, the money hub, life events, habits, sharing
+  and password-locked private goals
 - A home-screen widget panel with life event counters and the Money Tracker
 - Eighteen real captures from the Android build, from goals and money to
   widgets, habits and settings
