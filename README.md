@@ -54,7 +54,9 @@ Both are public, indexable and linked from the site footer, the app pages and th
   Display fonts
 - Reverse countdowns, money goals, the money hub, life events, habits and
   password-locked private goals
-- Six real captures from the Android build
+- A home-screen widget panel with life event counters and the Money Tracker
+- Eighteen real captures from the Android build, from goals and money to
+  widgets, habits and settings
 - A private-by-design panel and a dedicated policy link
 
 All imagery, fonts and content are local. There are no third-party runtime
@@ -84,7 +86,7 @@ dependencies, analytics, adverts or storage.
 │  ├─ img/                        # Helpful Pets screens, art, logos
 │  ├─ fonts/                      # Nunito 400/600/700/800
 │  └─ one-achiever/
-│     ├─ screens/                 # six real One Achiever captures
+│     ├─ screens/                 # 18 real One Achiever captures
 │     ├─ fonts/                   # Manrope and Playfair Display
 │     ├─ brand-logo.png
 │     ├─ brand-mark.png
