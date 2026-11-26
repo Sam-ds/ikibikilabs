@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Off the path | Helpful Pets by Ikibiki Labs</title>
-  <meta name="description" content="This page wandered off. Head back to Helpful Pets at Ikibiki Labs." />
+  <title>Off the path | Ikibiki Labs</title>
+  <meta name="description" content="This page wandered off. Head back to Ikibiki Labs and the apps." />
   <meta name="theme-color" content="#171331" />
   <meta name="robots" content="noindex" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -132,6 +132,7 @@
     }
     .error-footer a { color: var(--ink-soft); }
     .error-footer a:last-child { margin-left: auto; }
+    .error-footer__row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; width: 100%; }
     @media (max-width: 860px) {
       .error-main { grid-template-columns: 1fr; gap: 40px; padding: 42px 0 52px; }
       .error-art { order: -1; }
@@ -158,17 +159,18 @@
         <div class="error-code">404</div>
         <h1>This page wandered off.</h1>
         <p>
-          The buddy you're looking for isn't here. Let's get you back to the
-          lab. There's a very good cat waiting.
+          The page you're looking for isn't here. Head back to the lab, or jump
+          straight to one of the apps.
         </p>
         <div class="error-actions">
           <a class="btn btn--primary" href="/">
-            Back to Helpful Pets
+            Back to the lab
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
           </a>
+          <a class="btn btn--ghost" href="/one-achiever.html">One Achiever</a>
           <a class="btn btn--ghost" href="mailto:support@ikibikilabs.space">Report a broken link</a>
         </div>
-        <div class="error-meta"><i></i>Signal lost · but the buddy is fine</div>
+        <div class="error-meta"><i></i>Signal lost · but the apps are fine</div>
       </div>
 
       <div class="error-art" aria-hidden="true">
@@ -180,10 +182,12 @@
     </main>
 
     <footer class="error-footer">
-      <div class="container error-footer" style="border:0;padding:0;">
+      <div class="container error-footer__row">
         <span>© 2026 Ikibiki Labs</span>
-        <span>Helpful Pets · in build</span>
-        <a href="/#app">See the live app →</a>
+        <a href="/helpful-pets.html">Helpful Pets</a>
+        <a href="/one-achiever.html">One Achiever</a>
+        <a href="/one-achiever-privacy.html">One Achiever privacy</a>
+        <a href="/" style="margin-left:auto;">Back to the lab</a>
       </div>
     </footer>
   </div>

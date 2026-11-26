@@ -1,5 +1,5 @@
 /* ============================================================
-   HELPFUL PETS — interactions
+   HELPFUL PETS - interactions
    Vanilla JS, no dependencies
    ============================================================ */
 (() => {
@@ -128,7 +128,7 @@
   }
 
   /* ------------------------------------------------------------
-     Build progress — animate the bar into place
+     Build progress - animate the bar into place
      ------------------------------------------------------------ */
   const buildBar = $(".build-bar span");
   if (buildBar && !reduceMotion) {
@@ -139,7 +139,7 @@
   }
 
   /* ------------------------------------------------------------
-     Horizontal scrollers — drag, arrows, dots
+     Horizontal scrollers - drag, arrows, dots
      ------------------------------------------------------------ */
   function setupScroller(el, prevBtn, nextBtn, dotsEl) {
     if (!el) return;

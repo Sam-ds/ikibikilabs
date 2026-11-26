@@ -1,7 +1,7 @@
 {
-  "name": "Helpful Pets — Ikibiki Labs",
-  "short_name": "Helpful Pets",
-  "description": "A digital wellness companion that turns screen-time goals into a living pet.",
+  "name": "Ikibiki Labs",
+  "short_name": "Ikibiki Labs",
+  "description": "An independent studio building Helpful Pets and One Achiever. Small apps for a calmer, more intentional life.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#171331",

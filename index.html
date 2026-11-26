@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Helpful Pets, a digital wellness companion by Ikibiki Labs</title>
-  <meta name="description" content="Helpful Pets turns your screen-time goals into a living companion. A calmer phone, a happier buddy. Currently in build by Ikibiki Labs. Android beta in testing." />
+  <title>Ikibiki Labs | Small apps for a calmer, more intentional life</title>
+  <meta name="description" content="Ikibiki Labs is an independent studio building Helpful Pets, a digital wellness companion, and One Achiever, a cinematic goal tracker. Android first, local-first, no ads." />
   <meta name="theme-color" content="#171331" />
   <meta name="color-scheme" content="dark" />
   <link rel="canonical" href="https://ikibikilabs.space/" />
@@ -12,549 +12,278 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
 
-  <!-- Open Graph / social -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Ikibiki Labs" />
-  <meta property="og:title" content="Helpful Pets, a digital wellness companion" />
-  <meta property="og:description" content="Turn your screen-time goals into a living companion. A calmer phone, a happier buddy. Coming soon from Ikibiki Labs." />
+  <meta property="og:title" content="Ikibiki Labs | Helpful Pets and One Achiever" />
+  <meta property="og:description" content="Two focused apps from an independent studio: a digital wellness companion and a cinematic goal tracker. Android first, local-first, no ads." />
   <meta property="og:url" content="https://ikibikilabs.space/" />
-  <meta property="og:image" content="https://ikibikilabs.space/og-image.png" />
+  <meta property="og:image" content="https://ikibikilabs.space/og-studio.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Helpful Pets, a digital wellness companion" />
-  <meta name="twitter:description" content="A calmer phone, a happier buddy. A digital wellness companion by Ikibiki Labs, currently in build." />
-  <meta name="twitter:image" content="https://ikibikilabs.space/og-image.png" />
+  <meta name="twitter:title" content="Ikibiki Labs | Helpful Pets and One Achiever" />
+  <meta name="twitter:description" content="Small apps for a calmer, more intentional life. Two focused builds from Ikibiki Labs." />
+  <meta name="twitter:image" content="https://ikibikilabs.space/og-studio.png" />
 
   <link rel="stylesheet" href="css/styles.css" />
-  <noscript><style>.preloader { display: none !important; }</style></noscript>
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/showcase.css" />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Helpful Pets",
-    "applicationCategory": "HealthApplication",
-    "operatingSystem": "Android",
-    "description": "A digital wellness companion that turns screen-time goals into a living pet.",
+    "@type": "Organization",
+    "name": "Ikibiki Labs",
     "url": "https://ikibikilabs.space/",
-    "publisher": { "@type": "Organization", "name": "Ikibiki Labs", "url": "https://ikibikilabs.space/" },
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    "email": "support@ikibikilabs.space",
+    "description": "Independent design and engineering studio building Helpful Pets and One Achiever.",
+    "makesOffer": [
+      { "@type": "SoftwareApplication", "name": "Helpful Pets", "applicationCategory": "HealthApplication", "operatingSystem": "Android" },
+      { "@type": "SoftwareApplication", "name": "One Achiever", "applicationCategory": "ProductivityApplication", "operatingSystem": "Android" }
+    ]
   }
   </script>
 </head>
-<body>
-
-  <!-- ================= PRELOADER ================= -->
-  <div class="preloader" id="preloader" aria-hidden="true">
-    <div class="preloader__inner">
-      <div class="preloader__paw">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="7" cy="8" rx="1.9" ry="2.5"/><ellipse cx="12" cy="6.6" rx="1.9" ry="2.6"/><ellipse cx="17" cy="8" rx="1.9" ry="2.5"/><path d="M12 11.2c2.9 0 5 2.2 5 4.4 0 1.7-1.3 3-3 3-.9 0-1.5-.3-2-.6-.5.3-1.1.6-2 .6-1.7 0-3-1.3-3-3 0-2.2 2.1-4.4 5-4.4Z"/></svg>
-      </div>
-      <img class="preloader__wordmark" src="assets/img/logo-helpful-pets.png" alt="" />
-      <div class="preloader__bar"><span></span></div>
-      <p class="preloader__meta">Waking up your buddy...</p>
-      <div class="preloader__powered">
-        <span>Powered by</span>
-        <img src="assets/img/logo-ikibiki-labs.png" alt="Ikibiki Labs" />
-      </div>
-    </div>
-  </div>
-
-  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
-  <div class="grain" aria-hidden="true"></div>
+<body class="studio-page">
 
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ================= HEADER ================= -->
-  <header class="site-header" id="header">
-    <div class="container nav">
+  <header class="studio-header">
+    <div class="container studio-nav">
       <a class="brand" href="#top" aria-label="Ikibiki Labs home">
         <img src="assets/img/logo-ikibiki-labs.png" alt="Ikibiki Labs" />
       </a>
-      <span class="nav__divider" aria-hidden="true"></span>
-      <span class="product-label"><i class="status-dot"></i>Helpful Pets <em>in build</em></span>
-
-      <nav class="nav__links" aria-label="Primary">
-        <a href="#app">The app</a>
-        <a href="#buddies">Buddies</a>
-        <a href="#progress">Progress</a>
+      <nav class="studio-links" aria-label="Studio">
+        <a href="#apps">Apps</a>
+        <a href="#studio">Studio</a>
+        <a href="#contact">Contact</a>
       </nav>
-
-      <div class="nav__actions">
-        <button class="burger" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
-          <span></span><span></span>
-        </button>
-      </div>
+      <a class="btn btn--ghost btn--sm studio-contact" href="mailto:support@ikibikilabs.space">Say hello</a>
     </div>
   </header>
 
-  <!-- ================= MOBILE MENU ================= -->
-  <div class="mobile-menu" id="mobileMenu">
-    <nav class="mobile-menu__nav" aria-label="Mobile">
-      <a href="#app"><span>01</span>The app</a>
-      <a href="#buddies"><span>02</span>Buddies</a>
-      <a href="#progress"><span>03</span>Progress</a>
-    </nav>
-    <div class="mobile-menu__foot">
-      <span class="build-pill"><i></i>Build in progress</span>
-      <a class="mobile-menu__mail" href="mailto:support@ikibikilabs.space">support@ikibikilabs.space</a>
-      <a class="mobile-menu__mail" href="privacy-policy.html">Privacy Policy</a>
-      <span class="mobile-menu__meta">IKIBIKI LABS · EARTH · 2026</span>
-    </div>
-  </div>
-
   <main id="main">
-    <!-- ================= HERO ================= -->
-    <section class="hero" id="top">
-      <div class="hero__sky" aria-hidden="true">
-        <div class="moon"></div>
-        <div class="cloud cloud--a"></div>
-        <div class="cloud cloud--b"></div>
-        <div class="aurora aurora--violet"></div>
-        <div class="aurora aurora--mint"></div>
-        <span class="star" style="--x:8%;--y:18%;--s:2px;--d:0s"></span>
-        <span class="star" style="--x:16%;--y:64%;--s:1.5px;--d:1.2s"></span>
-        <span class="star" style="--x:26%;--y:11%;--s:2.5px;--d:2.1s"></span>
-        <span class="star" style="--x:34%;--y:38%;--s:1.5px;--d:.6s"></span>
-        <span class="star" style="--x:45%;--y:8%;--s:2px;--d:3.1s"></span>
-        <span class="star" style="--x:53%;--y:28%;--s:1.5px;--d:1.7s"></span>
-        <span class="star" style="--x:62%;--y:12%;--s:2px;--d:.3s"></span>
-        <span class="star" style="--x:71%;--y:52%;--s:1.5px;--d:2.6s"></span>
-        <span class="star" style="--x:79%;--y:22%;--s:2.5px;--d:1.4s"></span>
-        <span class="star" style="--x:88%;--y:70%;--s:2px;--d:.9s"></span>
-        <span class="star" style="--x:92%;--y:35%;--s:1.5px;--d:3.6s"></span>
-        <span class="star" style="--x:6%;--y:80%;--s:2px;--d:2.2s"></span>
-      </div>
-
-      <div class="container hero__inner">
-        <div class="hero__copy">
-          <div class="product-lockup" data-reveal>
-            <span class="paw-badge">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="7" cy="8" rx="1.9" ry="2.5"/><ellipse cx="12" cy="6.6" rx="1.9" ry="2.6"/><ellipse cx="17" cy="8" rx="1.9" ry="2.5"/><path d="M12 11.2c2.9 0 5 2.2 5 4.4 0 1.7-1.3 3-3 3-.9 0-1.5-.3-2-.6-.5.3-1.1.6-2 .6-1.7 0-3-1.3-3-3 0-2.2 2.1-4.4 5-4.4Z"/></svg>
-            </span>
-            <div>
-              <img class="product-wordmark" src="assets/img/logo-helpful-pets.png" alt="Helpful Pets" />
-              <span class="product-byline">A digital wellness companion by Ikibiki Labs</span>
-            </div>
-          </div>
-
-          <h1 data-reveal style="--d:.05s">
-            A calmer phone.<br />
-            <span class="grad">A happier little buddy.</span>
-          </h1>
-
-          <p class="hero__lede" data-reveal style="--d:.1s">
-            Helpful Pets turns your screen-time goals into a living companion.
-            Stay close to your limits and they stay happy. Drift too far and
-            they fade. A gentle nudge back to real life.
+    <section class="studio-hero" id="top">
+      <div class="container studio-hero__inner">
+        <div class="studio-copy">
+          <p class="eyebrow">Independent studio · Android first</p>
+          <h1>Small apps for a <span class="grad">calmer, more intentional</span> life.</h1>
+          <p class="studio-lede">
+            Ikibiki Labs builds focused products for the phone in your pocket.
+            One helps you protect your attention. The other helps you make
+            progress on the things that matter.
           </p>
-
-          <div class="build-status" data-reveal style="--d:.16s">
-            <div class="build-status__top">
-              <span class="build-pill"><i></i>Build in progress</span>
-              <span class="build-status__phase">Android beta · in testing</span>
-            </div>
-            <div class="build-bar" aria-hidden="true"><span></span></div>
-            <div class="build-steps" aria-hidden="true">
-              <span class="is-done">Core app</span>
-              <span class="is-done">Beta build</span>
-              <span class="is-current">Device testing</span>
-              <span>Play Store</span>
-            </div>
-            <p class="build-status__note">Updated 9 Nov 2026 · once the beta feels stable, the Play Store release is next.</p>
-          </div>
-
-          <div class="hero__cta" data-reveal style="--d:.22s">
-            <a class="btn btn--primary" href="#app">
-              See the live app
+          <div class="studio-cta">
+            <a class="btn btn--primary" href="#apps">
+              Explore the apps
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
             </a>
-            <a class="btn btn--ghost" href="#buddies">
-              Meet the buddies
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v13M5 12l7 7 7-7"/></svg>
-            </a>
+            <a class="btn btn--ghost" href="mailto:support@ikibikilabs.space">Say hello</a>
           </div>
-
-          <div class="hero__mini" data-reveal style="--d:.26s">
-            <span class="hero__mini-label"><i></i>Live app preview</span>
-            <div class="phone">
-              <div class="phone__screen">
-                <img src="assets/img/screen-home.jpg" width="712" height="1600" alt="Helpful Pets home screen showing a happy cat and today's screen-time budget" />
-              </div>
-              <span class="phone__shine" aria-hidden="true"></span>
-            </div>
-          </div>
-
-          <ul class="hero__meta" data-reveal style="--d:.28s">
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="3"/><path d="M8 10V8a4 4 0 0 1 8 0v2"/></svg>On-device &amp; private</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/></svg>Android first</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.4A4.1 4.1 0 0 1 12 7a4.1 4.1 0 0 1 7 3.6C19 15.6 12 20 12 20Z"/></svg>Free to start</li>
+          <ul class="studio-meta">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/></svg>Two apps in build</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.4A4.1 4.1 0 0 1 12 7a4.1 4.1 0 0 1 7 3.6C19 15.6 12 20 12 20Z"/></svg>Local-first</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="9"/></svg>No ads</li>
           </ul>
         </div>
 
-        <div class="hero__visual" data-reveal style="--d:.12s">
-          <div class="phone phone--hero">
-            <div class="phone__screen">
-              <img src="assets/img/screen-home.jpg" width="712" height="1600" alt="Helpful Pets home screen showing a happy cat, low screen time and a completed habit" />
-            </div>
-            <span class="phone__island" aria-hidden="true"></span>
-            <span class="phone__shine" aria-hidden="true"></span>
+        <div class="studio-hero__art">
+          <div class="studio-hero__glow studio-hero__glow--violet"></div>
+          <div class="studio-hero__glow studio-hero__glow--gold"></div>
+
+          <div class="studio-device studio-device--pets">
+            <img src="assets/img/screen-home.jpg" width="712" height="1600" alt="Helpful Pets home screen with a happy cat, screen time and a habit tracker" />
+            <span class="studio-device__label"><i></i>Helpful Pets</span>
           </div>
 
-          <div class="float-card float-card--biscuit">
-            <span class="coin" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.4c1.5 0 2.6 1.2 2.6 2.4 0 1-.8 1.8-1.7 1.8-.4 0-.6-.2-.9-.3-.3.1-.5.3-.9.3-.9 0-1.7-.8-1.7-1.8 0-1.2 1.1-2.4 2.6-2.4Z"/></svg>
-            </span>
-            <span class="float-card__text"><strong>+25 biscuits</strong><small>for a calm day</small></span>
-          </div>
-
-          <div class="float-card float-card--limit">
-            <span class="mini-ring" aria-hidden="true"><b>1%</b></span>
-            <span class="float-card__text"><strong>1m</strong><small>of a 2h budget</small></span>
-          </div>
-        </div>
-      </div>
-
-      <div class="container">
-        <div class="hero__strip" data-reveal style="--d:.32s">
-          <div class="strip-item">
-            <span class="strip-item__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14c3.2 0 4.4-6 8-6s4.8 6 8 6"/><path d="M4 18c3.2 0 4.4-4 8-4s4.8 4 8 4"/></svg></span>
-            <span><strong>Mood engine</strong><small>Your habits on the pets.</small></span>
-          </div>
-          <div class="strip-item">
-            <span class="strip-item__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg></span>
-            <span><strong>Focus sessions</strong><small>Your buddy naps while you stay focused.</small></span>
-          </div>
-          <div class="strip-item">
-            <span class="strip-item__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12h8M12 8v8"/><circle cx="12" cy="12" r="9"/></svg></span>
-            <span><strong>Biscuits</strong><small>Small rewards for real rest you take.</small></span>
+          <div class="studio-device studio-device--one">
+            <img src="assets/one-achiever/screens/home.jpg" width="712" height="1600" alt="One Achiever home screen with a featured goal, money summary and daily habits" />
+            <span class="studio-device__label"><i></i>One Achiever</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= LIVE APP ================= -->
-    <section class="section section--app" id="app">
+    <section class="studio-section studio-apps" id="apps">
       <div class="container">
-        <div class="section-head">
+        <div class="studio-head">
           <div>
-            <p class="eyebrow" data-reveal>The live app</p>
-            <h2 data-reveal style="--d:.06s">Real screens.<br />Real build.</h2>
+            <p class="eyebrow">The showcase</p>
+            <h2>Two apps. Two kinds of progress.</h2>
           </div>
-          <p class="section-head__lede" data-reveal style="--d:.12s">
-            These aren't concept boards. They're captures from the current beta
-            build on a real device. A few rough edges are still visible. That's
-            what “in progress” looks like.
+          <p>
+            One is about the time you give your phone. The other is about the
+            goals you give your days. Both are designed to feel calm, useful and
+            worth keeping.
           </p>
         </div>
 
-        <div class="screens-wrap" data-reveal>
-          <div class="screens-scroll" id="screensScroll">
-            <figure class="screen-card">
-              <div class="screen-card__frame">
-                <img src="assets/img/screen-home.jpg" width="712" height="1600" loading="lazy" alt="Helpful Pets home screen with a happy cat, screen time and a habit tracker" />
-                <span class="screen-card__shade" aria-hidden="true"></span>
-              </div>
-              <figcaption>
-                <span class="screen-card__index">01 / HOME</span>
-                <strong>Mood, budget, and biscuits at a glance.</strong>
-                <span>One look tells you how your day is going.</span>
-              </figcaption>
-            </figure>
-
-            <figure class="screen-card">
-              <div class="screen-card__frame">
-                <img src="assets/img/screen-focus.jpg" width="712" height="1600" loading="lazy" alt="Helpful Pets focus session screen with a timer ring and the cat resting nearby" />
-                <span class="screen-card__shade" aria-hidden="true"></span>
-              </div>
-              <figcaption>
-                <span class="screen-card__index">02 / FOCUS</span>
-                <strong>Your buddy naps while you work.</strong>
-                <span>15 to 60 minutes. Earn biscuits for stepping away.</span>
-              </figcaption>
-            </figure>
-
-            <figure class="screen-card">
-              <div class="screen-card__frame">
-                <img src="assets/img/screen-insights.jpg" width="712" height="1600" loading="lazy" alt="Helpful Pets insights screen showing the week view and screen-time summary" />
-                <span class="screen-card__shade" aria-hidden="true"></span>
-              </div>
-              <figcaption>
-                <span class="screen-card__index">03 / INSIGHTS</span>
-                <strong>A week in presence, not pixels.</strong>
-                <span>Gentle patterns, streaks and focus totals.</span>
-              </figcaption>
-            </figure>
-
-            <figure class="screen-card">
-              <div class="screen-card__frame">
-                <img src="assets/img/screen-habits.jpg" width="712" height="1600" loading="lazy" alt="Helpful Pets habit tracker with a completed daily habit" />
-                <span class="screen-card__shade" aria-hidden="true"></span>
-              </div>
-              <figcaption>
-                <span class="screen-card__index">04 / HABITS</span>
-                <strong>Tiny repeats that add up.</strong>
-                <span>Small loops that make the rest of the day easier.</span>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="screens-foot" data-reveal>
-          <span class="screens-hint"><i></i>Swipe or scroll the row</span>
-          <span class="screens-captured">Captured on Android · November 2026</span>
-        </div>
-
-        <div class="care-head" data-reveal>
-          <div>
-            <p class="eyebrow">Care, built in</p>
-            <h3>More than a timer.</h3>
-          </div>
-          <p>Gentle reminders, hydration, and a voice for every mood. All on-device, all in the same calm world.</p>
-        </div>
-
-        <div class="screens-grid" id="careScroll" data-reveal>
-          <figure class="screen-card">
-            <div class="screen-card__frame">
-              <img src="assets/img/screen-voice.jpg" width="712" height="1600" loading="lazy" alt="Helpful Pets pet voice settings screen with the option to record a clip for each mood" />
-              <span class="screen-card__shade" aria-hidden="true"></span>
+        <div class="studio-app-grid">
+          <article class="studio-app studio-app--pets">
+            <div class="studio-app__top">
+              <span class="studio-app__status"><i></i>Android beta · in testing</span>
+              <span class="studio-app__index">01</span>
             </div>
-            <figcaption>
-              <span class="screen-card__index">05 / PET VOICE</span>
-              <strong>A little voice, only when you ask.</strong>
-              <span>On-device speech, plus optional five-second recordings.</span>
-            </figcaption>
-          </figure>
 
-          <figure class="screen-card">
-            <div class="screen-card__frame">
-              <img src="assets/img/screen-reminders.jpg" width="712" height="1600" loading="lazy" alt="Helpful Pets reminders screen with a water reminder scheduled" />
-              <span class="screen-card__shade" aria-hidden="true"></span>
-            </div>
-            <figcaption>
-              <span class="screen-card__index">06 / REMINDERS</span>
-              <strong>Water, tablets, or anything else.</strong>
-              <span>Gentle nudges scheduled on your phone. No cloud.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="screen-card">
-            <div class="screen-card__frame">
-              <img src="assets/img/screen-water.jpg" width="712" height="1600" loading="lazy" alt="Helpful Pets water reminder screen with a daily hydration schedule" />
-              <span class="screen-card__shade" aria-hidden="true"></span>
-            </div>
-            <figcaption>
-              <span class="screen-card__index">07 / HYDRATION</span>
-              <strong>Hydration that fits your day.</strong>
-              <span>A sip schedule based on your weight and awake window.</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= NAP MODE ================= -->
-    <section class="section section--nap" id="nap">
-      <div class="container">
-        <div class="nap-card" data-reveal>
-          <div class="nap-card__copy">
-            <p class="eyebrow">Nap mode</p>
-            <h2>While you focus,<br />they rest.</h2>
-            <p>
-              Every focus session is a little holiday for your buddy. Start a
-              timer, put the phone down, and come back to a calmer you, with a
-              biscuit or two for pets.
+            <img class="studio-app__wordmark" src="assets/img/logo-helpful-pets.png" alt="Helpful Pets" />
+            <p class="studio-app__tagline">
+              A digital wellness companion that turns screen-time limits into a
+              happy little buddy. Focus together, build habits, and come back to
+              real life.
             </p>
-            <div class="nap-card__pills">
-              <span>15–60 min</span>
-              <span>Strict mode</span>
-              <span>Biscuits earned</span>
-            </div>
-          </div>
-          <div class="nap-card__art">
-            <img
-              src="assets/img/pets-napping.jpg"
-              width="1400"
-              height="700"
-              loading="lazy"
-              alt="Four sleepy Helpful Pets buddies resting on purple pillows"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= BUDDIES ================= -->
-    <section class="section" id="buddies">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow" data-reveal>Choose your buddy</p>
-            <h2 data-reveal style="--d:.06s">Four companions.<br />One calmer phone.</h2>
-          </div>
-          <p class="section-head__lede" data-reveal style="--d:.12s">
-            Four companions for now: cat, dog, monkey, or tiger. Name them,
-            set your limits, and they'll meet you there every day. More can join
-            later with calm days.
-          </p>
-        </div>
-
-        <div class="buddies" data-reveal>
-          <div class="buddies__scroll" id="petScroll" tabindex="0" aria-label="Scrollable buddy selection">
-            <article class="buddy-card" data-buddy="Cat">
-              <div class="buddy-card__art"><img src="assets/img/pet-cat.jpg" alt="A little orange cat sitting on a mossy stone" /></div>
-              <div class="buddy-card__body">
-                <span class="buddy-card__tag">The purr-fector</span>
-                <h3>Cat</h3>
-                <p>The cozy productivity purr-fector.</p>
-              </div>
-            </article>
-
-            <article class="buddy-card" data-buddy="Dog">
-              <div class="buddy-card__art"><img src="assets/img/pet-dog.jpg" alt="A golden puppy sitting on a mossy stone" /></div>
-              <div class="buddy-card__body">
-                <span class="buddy-card__tag">The focus-side kick</span>
-                <h3>Dog</h3>
-                <p>Your loyal focus-side kick.</p>
-              </div>
-            </article>
-
-            <article class="buddy-card" data-buddy="Monkey">
-              <div class="buddy-card__art"><img src="assets/img/pet-monkey.jpg" alt="A little monkey sitting on a mossy stone" /></div>
-              <div class="buddy-card__body">
-                <span class="buddy-card__tag">The cheeky nudge</span>
-                <h3>Monkey</h3>
-                <p>A cheeky nudge to swing back.</p>
-              </div>
-            </article>
-
-            <article class="buddy-card" data-buddy="Tiger">
-              <div class="buddy-card__art"><img src="assets/img/pet-tiger.jpg" alt="A little tiger standing on a mossy stone" /></div>
-              <div class="buddy-card__body">
-                <span class="buddy-card__tag">The gentle heavyweight</span>
-                <h3>Tiger</h3>
-                <p>Bold energy, gentle paws.</p>
-              </div>
-            </article>
-          </div>
-
-          <div class="buddies__foot">
-            <p class="buddies__note">Swipe the row to meet them all. Your first buddy is free; more can join later with calm days.</p>
-            <div class="buddies__controls">
-              <button class="round-btn" id="petPrev" type="button" aria-label="Previous buddy" aria-controls="petScroll">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6M12 5l-7 7 7 7"/></svg>
-              </button>
-              <div class="buddies__dots" id="petDots" aria-hidden="true"></div>
-              <button class="round-btn" id="petNext" type="button" aria-label="Next buddy" aria-controls="petScroll">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= PROGRESS ================= -->
-    <section class="section" id="progress">
-      <div class="container">
-        <div class="progress-panel" data-reveal>
-          <div class="progress-panel__intro">
-            <p class="eyebrow">Build in progress</p>
-            <h2>Where we're at.</h2>
-            <p>
-              Past the concept stage. The core app is built, the beta is in
-              device testing, and the Play Store release is next. We'll keep
-              this page honest as it moves.
-            </p>
-            <div class="progress-meta">
-              <span class="build-pill"><i></i>Active build</span>
-              <span>Last updated · 9 Nov 2026</span>
-            </div>
-            <ul class="chips" aria-label="Features already in the beta">
-              <li>Screen-time moods</li><li>Focus sessions</li><li>Biscuits</li>
-              <li>Habits</li><li>Insights</li><li>Reminders</li><li>Widgets</li>
+            <ul class="studio-app__tags">
+              <li>Screen-time moods</li>
+              <li>Focus sessions</li>
+              <li>Habits</li>
+              <li>Insights</li>
             </ul>
+            <div class="studio-app__actions">
+              <a class="btn btn--primary" href="helpful-pets.html">Explore Helpful Pets
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+              </a>
+              <a class="studio-app__privacy" href="privacy-policy.html">Privacy</a>
+            </div>
+            <div class="studio-app__art studio-app__art--pets">
+              <img src="assets/img/pets-napping.jpg" width="1400" height="700" loading="lazy" alt="Four sleepy Helpful Pets buddies resting on purple pillows" />
+            </div>
+          </article>
+
+          <article class="studio-app studio-app--one">
+            <div class="studio-app__top">
+              <span class="studio-app__status"><i></i>New app · in build</span>
+              <span class="studio-app__index">02</span>
+            </div>
+
+            <div class="studio-app__brand">
+              <img src="assets/one-achiever/brand-mark.png" alt="" />
+              <div>
+                <h3>One Achiever</h3>
+                <span>by Ikibiki Labs</span>
+              </div>
+            </div>
+            <p class="studio-app__tagline">
+              A cinematic goal tracker for big targets. Milestones, money goals,
+              life events and habits, <em>one cross at a time.</em>
+            </p>
+            <ul class="studio-app__tags">
+              <li>Reverse countdowns</li>
+              <li>Money goals</li>
+              <li>Life events</li>
+              <li>Private goals</li>
+            </ul>
+            <div class="studio-app__actions">
+              <a class="btn" href="one-achiever.html">Explore One Achiever
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+              </a>
+              <a class="studio-app__privacy" href="one-achiever-privacy.html">Privacy</a>
+            </div>
+            <div class="studio-app__art studio-app__art--one">
+              <div class="studio-one-chip">
+                <span>Cross streak</span>
+                <strong><em>7 days</em> in motion</strong>
+              </div>
+              <div class="studio-mini-phone">
+                <img src="assets/one-achiever/screens/goals.jpg" width="712" height="1600" loading="lazy" alt="One Achiever goals list with active goals" />
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio-section studio-values-section" id="studio">
+      <div class="container">
+        <div class="studio-head">
+          <div>
+            <p class="eyebrow">The studio</p>
+            <h2>Built small. Built to keep.</h2>
           </div>
+          <p>
+            We are an independent lab with a simple rule: make software that
+            respects your attention and earns its place on your phone.
+          </p>
+        </div>
 
-          <ol class="timeline">
-            <li class="timeline__item is-done">
-              <span class="timeline__dot"></span>
-              <div class="timeline__body">
-                <span class="timeline__status">Done</span>
-                <h3>Core experience</h3>
-                <p>Mood engine, focus sessions, biscuits, habits, insights and reminders, all working together.</p>
-              </div>
-            </li>
-            <li class="timeline__item is-done">
-              <span class="timeline__dot"></span>
-              <div class="timeline__body">
-                <span class="timeline__status">Built</span>
-                <h3>Android beta</h3>
-                <p>Installable beta build with widgets, on-device voice and no cloud dependency.</p>
-              </div>
-            </li>
-            <li class="timeline__item is-current">
-              <span class="timeline__dot"></span>
-              <div class="timeline__body">
-                <span class="timeline__status">In progress</span>
-                <h3>Device testing &amp; polish</h3>
-                <p>Real phones, real routines, edge cases and accessibility. This is the slow, careful part.</p>
-              </div>
-            </li>
-            <li class="timeline__item">
-              <span class="timeline__dot"></span>
-              <div class="timeline__body">
-                <span class="timeline__status">Next</span>
-                <h3>Play Store release</h3>
-                <p>Store listing, privacy declarations, final QA. Then Helpful Pets is out in the world.</p>
-              </div>
-            </li>
-          </ol>
+        <div class="studio-values">
+          <article class="studio-value">
+            <span class="studio-value__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v6c0 4.2 2.9 7.3 7 9 4.1-1.7 7-4.8 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3>Local-first by default</h3>
+            <p>Your data stays on your device. No accounts, no adverts, no endless feeds.</p>
+          </article>
+
+          <article class="studio-value">
+            <span class="studio-value__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg>
+            </span>
+            <h3>One problem at a time</h3>
+            <p>Small tools that do a few things properly instead of everything badly.</p>
+          </article>
+
+          <article class="studio-value">
+            <span class="studio-value__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.4"/></svg>
+            </span>
+            <h3>Made for the long run</h3>
+            <p>We ship, listen, and keep improving the details that make an app feel cared for.</p>
+          </article>
+        </div>
+
+        <div class="studio-strip">
+          <span><i></i>Two apps in build</span>
+          <span>Android first · Local-first · Independent</span>
         </div>
       </div>
-    </section></main>
+    </section>
 
-  <!-- ================= FOOTER ================= -->
-  <footer class="footer">
-    <div class="container footer__top">
-      <div class="footer__brand">
-        <img class="footer__product" src="assets/img/logo-helpful-pets.png" alt="Helpful Pets" />
-        <p>A digital wellness companion by <strong>Ikibiki Labs</strong>.<br />Built for calmer phones and happier humans.</p>
-        <span class="build-pill"><i></i>Build in progress</span>
+    <section class="studio-contact-band" id="contact">
+      <div class="container studio-contact-band__inner">
+        <div>
+          <p class="eyebrow">Say hello</p>
+          <h2>Have a project, a question, or an idea?</h2>
+          <p>Reach the lab directly. We read everything and reply with a real answer.</p>
+        </div>
+        <a class="btn btn--primary" href="mailto:support@ikibikilabs.space">
+          support@ikibikilabs.space
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="studio-footer">
+    <div class="container studio-footer__top">
+      <div class="studio-footer__brand">
+        <a class="brand" href="#top" aria-label="Ikibiki Labs home">
+          <img src="assets/img/logo-ikibiki-labs.png" alt="Ikibiki Labs" />
+        </a>
+        <p>Independent design and engineering studio. Building small apps for a calmer, more intentional life.</p>
+        <span class="build-pill"><i></i>Two apps in build</span>
       </div>
 
-      <div class="footer__cols">
-        <div class="footer__col">
-          <span>Explore</span>
-            <a href="#app">The live app</a>
-          <a href="#buddies">Buddies</a>
-          <a href="#progress">Progress</a>
+      <div class="studio-footer__cols">
+        <div class="studio-footer__col">
+          <span>Apps</span>
+          <a href="helpful-pets.html">Helpful Pets</a>
+          <a href="one-achiever.html">One Achiever</a>
         </div>
-        <div class="footer__col">
-          <span>Support</span>
+        <div class="studio-footer__col">
+          <span>Legal</span>
+          <a href="privacy-policy.html">Pets by Ikibiki privacy</a>
+          <a href="one-achiever-privacy.html">One Achiever privacy</a>
+        </div>
+        <div class="studio-footer__col">
+          <span>Contact</span>
           <a href="mailto:support@ikibikilabs.space">support@ikibikilabs.space</a>
-          <a href="privacy-policy.html">Privacy Policy</a>
-        </div>
-        <div class="footer__col">
-          <span>The lab</span>
-          <a href="https://ikibikilabs.space" rel="noopener">ikibikilabs.space</a>
-          <span class="footer__meta">Android · 2026</span>
+          <a href="#top">Back to top</a>
         </div>
       </div>
     </div>
 
-    <div class="container footer__bottom">
-      <span>© <span id="year">2026</span> Ikibiki Labs. All rights reserved.</span>
-      <a class="footer__to-top" href="#top">Back to top
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M5 13l7-7 7 7"/></svg>
-      </a>
-    </div>
-
-    <div class="footer__studio" aria-hidden="true">
-      <img src="assets/img/logo-ikibiki-labs.png" alt="" />
+    <div class="container studio-footer__bottom">
+      <span>© 2026 Ikibiki Labs. All rights reserved.</span>
+      <span>Android first · Local-first · No ads</span>
+      <a href="#top">Back to top ↑</a>
     </div>
   </footer>
 
-  <script src="js/main.js" defer></script>
 </body>
 </html>
