@@ -479,9 +479,9 @@ body.studio-page {
 .studio-app__actions .btn { height: 44px; padding: 0 18px; font-size: 0.8rem; }
 
 .studio-app--one .studio-app__actions .btn {
-  color: #231b0d;
-  background: linear-gradient(100deg, #f0cd86, #e3a944);
-  box-shadow: 0 14px 32px -14px rgba(231, 183, 92, 0.9);
+  color: #241b0c;
+  background: linear-gradient(100deg, #e6d1a4, #c29a52);
+  box-shadow: 0 14px 32px -14px rgba(194, 154, 82, 0.75);
 }
 
 .studio-app__privacy {
